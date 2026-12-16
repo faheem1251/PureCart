@@ -1,0 +1,12 @@
+{
+  "name": "purecart-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.js",
+    "test": "node --test"
+  },
+  "dependencies": { "express": "5.2.1", "mongodb": "7.5.0" }
+}
